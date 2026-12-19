@@ -1,0 +1,9 @@
+*.bak
+backup_*.sql
+docs/backup_*.sql
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+config.local.sql
