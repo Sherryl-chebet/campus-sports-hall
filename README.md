@@ -15,7 +15,7 @@ sports, bookings, payments and an audit log.
 |---|---|
 | `01_schema.sql` | Creates the database |
 | `02_tables.sql` | Tables, constraints, foreign keys |
-| `03_data.sql` | Sample data load |
+| `03_data.sql` | Sample data, one file per table, run in order |
 | `04_indexes.sql` | Indexes with justification |
 | `05_triggers.sql` | Validation, cost calculation, audit |
 | `06_queries/` | Query set |
